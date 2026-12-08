@@ -1,511 +1,265 @@
-# ZeoN™ Discord Bot - Privacy Policy
 
-**Last Updated:** November 26, 2025  
-**Effective Date:** November 26, 2025
+# Privacy Policy for AxioN
 
----
+**Effective Date:** December 9, 2026  
+**Last Updated:** December 9, 2026
 
-## 1. Introduction
+AxioN (“we,” “us,” or “our”) operates a Discord bot that provides moderation, server management, automation, logging, entertainment, economy, music, image, and artificial-intelligence features. This Privacy Policy explains how AxioN collects, uses, stores, and protects information.
 
-Welcome to the Privacy Policy for **ZeoN™** ("we", "us", "our", or "the Bot"). We are committed to protecting your privacy and ensuring transparency about how we collect, use, store, and protect your data.
-
-This Privacy Policy explains our data practices for ZeoN™, a comprehensive Discord bot providing anti-nuke protection, automoderation, ticket systems, music playback, fun commands, autoresponders, automations, autoroles, voice moderation, moderation tools, utility commands, and more.
-
-By using ZeoN™, you consent to the data practices described in this Privacy Policy. If you do not agree with this Privacy Policy, please discontinue use of the Bot immediately.
+By inviting or using AxioN, server administrators and users agree to this Privacy Policy. If you do not agree, remove AxioN from your Discord server and stop using its features.
 
 ---
 
-## 2. Information We Collect
+## 1. Information We Collect
 
-### 2.1 Automatically Collected Data
+AxioN may collect or process the following information:
 
-When you use ZeoN™, we automatically collect certain information necessary for the Bot to function:
+- Discord user IDs
+- Discord server or guild IDs
+- Server channel and role IDs
+- Server names and configuration settings
+- Usernames, nicknames, avatar URLs, and display information accessible through Discord
+- Message content where required for commands or enabled features
+- Attachments or image URLs submitted through image, moderation, backup, or AI features
+- Moderation records, warnings, bans, kicks, and anti-nuke events
+- Invite, leveling, economy, giveaway, ticket, AFK, voice, and statistics data
+- AI chatbot conversations and conversation preferences
+- Presence or activity information when a specific Discord command requests it
+- Command usage and basic operational logs
+- Temporary error and diagnostic information
 
-#### Server Data
-- **Server ID:** Unique identifier for Discord servers
-- **Server name and settings:** For display and configuration purposes
-- **Channel IDs and names:** To provide channel-specific features
-- **Role IDs and names:** For permission management and autorole features
-- **Server configuration:** Custom settings, enabled features, and preferences
-- **Server member count:** For analytics and statistics
-
-#### User Data
-- **User ID:** Your unique Discord identifier
-- **Username and discriminator:** For identification and display
-- **Avatar URL:** For profile displays and embeds
-- **Roles:** To enforce permissions and autorole functionality
-- **Join dates:** For member tracking features
-- **Nickname:** Server-specific display name
-
-#### Message Data (Limited)
-- **Message IDs:** For logging and moderation
-- **Message content:** Only when explicitly required for:
-  - Automoderation (spam detection, content filtering)
-  - Autoresponder triggers
-  - Command processing
-  - Ticket systems
-  - Moderation logs
-- **Message metadata:** Timestamps, author, channel, attachments (URLs only)
-- **Deleted/edited message logs:** For moderation purposes (if enabled)
-
-#### Voice Data
-- **Voice state information:** Channel connections, mute/deafen status
-- **Voice activity logs:** Join/leave times, duration (if enabled)
-- **Voice channel IDs:** For voice moderation features
-
-#### Interaction Data
-- **Command usage:** Commands executed, parameters used
-- **Button/menu interactions:** Interactions with Bot features
-- **Reaction data:** For reaction roles and interactive features
-- **Timestamps:** When interactions occur
-
-### 2.2 User-Provided Data
-
-You may provide additional data through:
-
-#### Configuration Settings
-- **Custom commands and responses:** Autoresponder configurations
-- **Moderation settings:** Warning thresholds, punishment configurations
-- **Welcome/goodbye messages:** Custom text and images
-- **Autorole rules:** Criteria for automatic role assignment
-- **Whitelists/blacklists:** Anti-nuke trusted users, filtered words
-- **Ticket categories and settings:** Support system configuration
-- **Music preferences:** Playlist data, favorite tracks
-
-#### User-Generated Content
-- **Ticket conversations:** Messages within support tickets
-- **Moderation cases:** Reports, notes, and case details
-- **Custom embed content:** User-created embeds and announcements
-- **Poll responses and votes:** Participation in Bot-created polls
-- **Economy data:** Virtual currency balances, transactions (if applicable)
-- **Level/XP data:** User activity and progression (if enabled)
-
-### 2.3 Data We Do NOT Collect
-
-ZeoN™ explicitly does NOT collect:
-- Private/direct messages unless the Bot is directly involved
-- Message content outside of configured features
-- Personal information beyond Discord-provided data
-- Payment information (processed by third-party providers)
-- Location data
-- Device information or IP addresses
-- Biometric data
-- Sensitive personal information (health, financial, etc.)
+AxioN does not intentionally collect payment information or Discord passwords.
 
 ---
 
-## 3. How We Use Your Data
+## 2. Message Content
 
-### 3.1 Primary Purposes
+AxioN processes message content only when necessary to provide enabled features, including:
 
-We use collected data exclusively to:
+- Moderation and anti-spam protection
+- Link, invite, mention, and prohibited-word detection
+- Logging and server event tracking
+- Commands and slash-command processing
+- Autoresponders and reaction roles
+- AI chatbot and roleplay features
+- Counting, leveling, and community statistics
+- Tickets and support features
+- Moderation evidence, backup, and recovery features
 
-#### Provide Bot Functionality
-- Execute commands and features
-- Process automoderation rules
-- Manage ticket systems
-- Play music and manage queues
-- Deliver autoresponder triggers
-- Implement automations and autoroles
-- Moderate voice channels
-- Generate server statistics and insights
+AxioN does not continuously read or store ordinary server messages. Messages are generally used only for real-time processing. Message content may be stored when a user enables an AI chatbot, when a feature requires persistent configuration, or when server logging or moderation settings require it.
 
-#### Security and Protection
-- Detect and prevent abuse
-- Anti-nuke protection and threat detection
-- Spam and raid prevention
-- Identify Terms of Service violations
-- Maintain Bot integrity and security
-- Audit logging for accountability
-
-#### Service Improvement
-- Analyze usage patterns and trends
-- Identify bugs and performance issues
-- Develop new features and enhancements
-- Optimize Bot performance
-- Generate anonymized statistics
-
-#### Support and Communication
-- Respond to user inquiries
-- Troubleshoot technical issues
-- Provide customer support
-- Send service announcements (critical updates only)
-- Investigate reported issues
-
-#### Legal Compliance
-- Comply with legal obligations
-- Respond to lawful requests
-- Enforce our Terms of Service
-- Protect our rights and property
-
-### 3.2 Data Minimization
-
-We adhere to data minimization principles:
-- Only collect data necessary for Bot functionality
-- Automatically delete data when no longer needed
-- Provide options to disable data collection for certain features
-- Regularly review and purge unnecessary data
+Users may disable AI chatbot features or stop using them to prevent further AI conversation processing. Server administrators may disable optional moderation, logging, and automation features they do not want to use.
 
 ---
 
-## 4. Data Storage and Retention
+## 3. Presence and Activity Information
 
-### 4.1 Storage Infrastructure
+AxioN may process Discord presence or activity information when a server member uses a command that requires it. This may include:
 
-- **Secure databases:** Data is stored in encrypted databases
-- **Geographic location:** Servers located in [Your Server Location/Region]
-- **Backup systems:** Regular backups for data integrity
-- **Access controls:** Strict access limitations to authorized personnel only
+- Online, idle, do-not-disturb, or offline status
+- Custom status text
+- Game activity
+- Spotify or music activity
+- Streaming activity
+- Other Discord activities
 
-### 4.2 Retention Periods
+AxioN does not maintain a continuous presence-tracking database and does not use presence data for advertising or automated behavioral profiling. Presence information is accessed through Discord’s Gateway and is used only for the functionality of commands that request it.
 
-Different data types are retained for varying periods:
-
-#### Configuration Data
-- **Active servers:** Retained while the Bot is in the server
-- **Removed servers:** Deleted within 30 days of Bot removal
-- **Custom settings:** Retained for 90 days after Bot removal
-
-#### Moderation Data
-- **Active cases:** Retained indefinitely while relevant
-- **Audit logs:** Retained for 180 days (configurable by server)
-- **Warning/punishment history:** Retained for 1 year or as configured
-
-#### Ticket Data
-- **Active tickets:** Retained while open
-- **Closed tickets:** Retained for 90 days or as configured
-- **Transcripts:** Retained according to server settings
-
-#### Message Logs
-- **Moderation logs:** 30-180 days (configurable)
-- **Automod cache:** 24-48 hours
-- **Command history:** 30 days
-
-#### Music Data
-- **Queue data:** Cleared when playback ends
-- **Playlist data:** Retained until manually deleted
-
-#### Usage Analytics
-- **Command statistics:** Aggregated and anonymized, retained indefinitely
-- **Performance metrics:** Retained for 90 days
-
-#### User-Specific Data
-- **Economy data:** Retained while active; 180 days inactive
-- **Level/XP data:** Retained while active; 365 days inactive
-- **Personal settings:** Retained while Bot is in mutual servers
-
-### 4.3 Data Deletion
-
-You can request data deletion by:
-- Removing the Bot from your server (auto-deletes within 30 days)
-- Leaving all servers with ZeoN™ (user data deleted within 90 days)
-- Contacting us directly for manual deletion
-- Using in-bot data management commands (if available)
-
-**Manual Data Deletion Process:**
-1. Join our official support server: [Your Discord Support Server Link]
-2. Contact our development team directly
-3. Provide your Discord User ID for verification
-4. Our team will immediately process your deletion request upon first interaction
-5. All your personal data will be permanently removed from our systems
-6. You will receive confirmation once the deletion is complete
-
-We prioritize user privacy and aim to complete all manual deletion requests within 24 hours of first contact.
+Users may control their Discord status and activity visibility through Discord’s privacy and activity settings.
 
 ---
 
-## 5. Data Sharing and Disclosure
+## 4. Data Storage
 
-### 5.1 Third-Party Sharing
+Most AxioN server data is stored in local databases or configuration files controlled by the bot operator. Depending on the enabled features, data may include:
 
-We do NOT sell, rent, or trade your data. Limited sharing occurs only with:
+- SQLite databases containing server settings and records
+- JSON configuration files
+- Moderation warnings and audit records
+- Member, role, channel, and guild IDs
+- Economy and leveling records
+- AI conversation history
+- Ticket and giveaway data
+- Logging configuration
+- Autoresponder and reaction-role settings
+- Backup and anti-nuke configuration
 
-#### Service Providers
-- **Hosting providers:** To store and process data
-- **Analytics services:** Anonymized usage statistics only
-- **Payment processors:** For premium features (if applicable)
-- **Music APIs:** Song metadata and playback requests only
-
-All third parties are contractually bound to protect your data.
-
-#### Discord Platform
-- The Bot operates on Discord's infrastructure
-- Subject to Discord's Privacy Policy
-- Data visible to Discord as per their platform policies
-
-### 5.2 Legal Disclosures
-
-We may disclose data when required to:
-- Comply with legal obligations (court orders, subpoenas)
-- Enforce our Terms of Service
-- Protect rights, safety, and security
-- Prevent fraud or illegal activities
-- Respond to government requests
-
-We will notify affected users unless prohibited by law.
-
-### 5.3 Business Transfers
-
-In the event of a merger, acquisition, or sale:
-- We will notify users before data transfer
-- Your data will remain subject to this Privacy Policy
-- You may delete your data before transfer
+Storage data is used only to operate the relevant bot feature for the server. Access should be restricted to authorized bot operators and server administrators where applicable.
 
 ---
 
-## 6. Data Security
+## 5. AI Features
 
-### 6.1 Security Measures
+When users use AxioN’s AI, chatbot, roleplay, summarization, or image-analysis features, submitted message text or image URLs may be sent to third-party AI providers, such as Google Gemini or Groq, for processing.
 
-We implement industry-standard security practices:
+The information sent may include:
 
-#### Technical Safeguards
-- **Encryption:** Data encrypted at rest and in transit (TLS/SSL)
-- **Access controls:** Role-based access, two-factor authentication
-- **Secure APIs:** Rate limiting, authentication tokens
-- **Regular updates:** Security patches and updates
-- **Monitoring:** Real-time threat detection and logging
-- **Firewalls:** Network-level protection
+- The user’s submitted prompt
+- Recent conversation context
+- A configured personality or roleplay setting
+- An image URL or image data
+- Server or user identifiers when required for request management
 
-#### Administrative Safeguards
-- **Staff training:** Security awareness and best practices
-- **Background checks:** For personnel with data access
-- **Incident response:** Procedures for security breaches
-- **Regular audits:** Security and compliance reviews
+AxioN does not use Discord messages to train its own machine-learning or AI models. Submitted content is processed solely to provide the requested AI response.
 
-#### Physical Safeguards
-- **Data centers:** Secure, monitored facilities
-- **Redundancy:** Geographic distribution and backups
-- **Disaster recovery:** Business continuity plans
-
-### 6.2 Limitations
-
-Despite our efforts:
-- No system is 100% secure
-- We cannot guarantee absolute security
-- Users are responsible for their Discord account security
-- Report security vulnerabilities to us immediately
-
-### 6.3 Breach Notification
-
-In the event of a data breach:
-- We will investigate immediately
-- Notify affected users within 72 hours
-- Report to relevant authorities as required
-- Take remedial action to prevent recurrence
+The data-handling practices of each third-party provider are governed by that provider’s own privacy policy. Users should avoid submitting passwords, payment information, government identifiers, private medical information, or other sensitive information to AI features.
 
 ---
 
-## 7. Your Rights and Choices
+## 6. Third-Party Services
 
-### 7.1 Access Rights
+AxioN may connect with third-party services to provide specific functionality. These services may include:
 
-You have the right to:
-- **Access your data:** Request copies of data we hold
-- **Data portability:** Receive data in a structured format
-- **Rectification:** Correct inaccurate data
-- **Erasure:** Request deletion of your data
-- **Restriction:** Limit processing of your data
-- **Objection:** Object to certain data processing
+- Discord
+- Google Gemini
+- Groq
+- Spotify
+- YouTube
+- Top.gg
+- RapidAPI
+- Pexels
+- Cloudflare services
+- OpenStreetMap or Nominatim
+- Public image, GIF, weather, translation, dictionary, or utility APIs
 
-### 7.2 How to Exercise Rights
-
-To exercise your rights:
-1. Contact us through our support server or email
-2. Provide verification of your identity (Discord User ID)
-3. Specify your request clearly
-4. Allow up to 30 days for processing
-
-### 7.3 Opt-Out Options
-
-You can opt-out of certain features:
-- Disable specific Bot features in your server
-- Use commands to delete your personal data
-- Adjust privacy settings in Bot configuration
-- Remove the Bot from your server entirely
-
-### 7.4 California Privacy Rights (CCPA)
-
-If you are a California resident, you have additional rights:
-- Right to know what data is collected
-- Right to deletion of personal information
-- Right to opt-out of data "sales" (we don't sell data)
-- Right to non-discrimination for exercising rights
-
-### 7.5 European Privacy Rights (GDPR)
-
-If you are in the European Economic Area:
-- Legal basis for processing: Legitimate interest, consent, contract
-- Right to lodge a complaint with supervisory authority
-- Right to withdraw consent at any time
-- Data protection officer contact: [Your DPO Contact]
+AxioN only sends information necessary to perform the requested operation. Third-party services process data according to their own terms and privacy policies. AxioN is not responsible for third-party data handling outside AxioN’s control.
 
 ---
 
-## 8. Children's Privacy
+## 7. How We Use Information
 
-### 8.1 Age Restrictions
+We use collected information to:
 
-ZeoN™ complies with the Children's Online Privacy Protection Act (COPPA):
-- The Bot is not directed at children under 13
-- We do not knowingly collect data from children under 13
-- Discord's minimum age is 13 (or higher in some regions)
+- Operate and maintain AxioN
+- Provide moderation and server-protection features
+- Generate AI responses
+- Store server configuration
+- Respond to commands
+- Manage warnings, tickets, giveaways, leveling, economy, and role features
+- Provide logging and audit records
+- Prevent spam, abuse, and unauthorized actions
+- Diagnose errors and maintain service reliability
+- Improve stability and functionality
 
-### 8.2 Parental Rights
-
-If you believe a child under 13 has provided data:
-- Contact us immediately
-- We will delete the data promptly
-- We will take steps to prevent future collection
-
----
-
-## 9. International Data Transfers
-
-### 9.1 Cross-Border Transfers
-
-If you use ZeoN™ outside of [Your Region]:
-- Data may be transferred internationally
-- We ensure adequate protection through:
-  - Standard contractual clauses
-  - Privacy Shield frameworks (where applicable)
-  - Adequate safeguards as required by law
-
-### 9.2 Your Consent
-
-By using ZeoN™, you consent to international data transfers as described.
+AxioN does not intentionally sell Discord user data or use server data for advertising.
 
 ---
 
-## 10. Cookies and Tracking
+## 8. Discord Intents
 
-### 10.1 Bot Usage
+AxioN requires Discord privileged intents only where needed for its features:
 
-ZeoN™ does not use cookies or web tracking technologies within Discord.
+### Guild Members Intent
 
-### 10.2 Website (If Applicable)
+Used to identify server members and provide features such as role management, verification, welcome and leave events, moderation, invite tracking, member lookup, leveling, and anti-nuke protection.
 
-If we operate a website:
-- Essential cookies for functionality
-- Analytics cookies (with consent)
-- Cookie policy available on the website
-- Options to manage cookie preferences
+### Guild Presences Intent
 
----
+Used to display status or activity information in commands that require it. Presence data is not stored continuously or used for persistent user profiling.
 
-## 11. Changes to This Privacy Policy
+### Message Content Intent
 
-### 11.1 Updates
+Used to process command text, moderation rules, automod checks, autoresponders, AI chatbot conversations, logging, counting, reaction roles, and server automation.
 
-We may update this Privacy Policy to:
-- Reflect changes in Bot functionality
-- Comply with legal requirements
-- Improve our practices
-- Address user feedback
-
-### 11.2 Notification
-
-We will notify you of significant changes through:
-- In-bot announcements
-- Support server notifications
-- Updated "Last Updated" date
-- Direct messages (for material changes)
-
-### 11.3 Your Continued Use
-
-Continued use after changes constitutes acceptance. If you disagree:
-- Stop using the Bot
-- Request data deletion
-- Contact us with concerns
+Server administrators may disable features that require these intents in Discord or remove the bot if they do not wish for it to process the relevant data.
 
 ---
 
-## 12. Third-Party Services
+## 9. Data Retention
 
-### 12.1 External Integrations
+Data is retained for as long as necessary to provide the relevant feature or until it is deleted or removed by an authorized user or server administrator.
 
-ZeoN™ may integrate with:
-- **Music services:** YouTube, Spotify, SoundCloud (APIs only)
-- **Analytics:** Privacy-respecting analytics platforms
-- **Payment processors:** Secure payment gateways (if applicable)
+Examples include:
 
-### 12.2 Third-Party Policies
+- Server settings: retained until changed or removed
+- Warnings and moderation records: retained until cleared or expired
+- Economy, leveling, and invite records: retained until reset or deleted
+- AI conversation history: retained temporarily or until a user clears it
+- Logs: retained until removed or expired according to server configuration
+- Backups: retained until deleted or replaced
+- AI or moderation records: removed when their corresponding feature or data is cleared
 
-External services have their own privacy policies:
-- We are not responsible for third-party practices
-- Review their policies independently
-- Data shared is limited to necessary information
-
----
-
-## 13. Data Controller Information
-
-### 13.1 Controller Identity
-
-The data controller for ZeoN™ is:
-- **Entity Name:** [Your Legal Entity/Name]
-- **Location:** [Your Address/Region]
-- **Contact:** [Your Contact Email]
-
-### 13.2 Representative (EU/EEA)
-
-If applicable, our EU/EEA representative:
-- **Name:** [EU Representative Name]
-- **Contact:** [EU Representative Email]
+AI conversation cleanup features may automatically remove old or inactive conversation records.
 
 ---
 
-## 14. Contact Us
+## 10. Data Deletion and Opt-Out
 
-### 14.1 Privacy Inquiries
+Users may request deletion of supported data by:
 
-For privacy-related questions or concerns:
+- Using AxioN commands that clear conversation history or personal AI data
+- Removing or resetting the relevant server feature
+- Asking an authorized server administrator to remove the bot or its configuration
+- Contacting the bot operator using the contact details below
 
-- **Support Server:** https://discord.gg/HwHD8a5QXa
-- **Website:** [ZeoN Website](https://nexusglobal.vercel.app/)
-- **Documentation:** [Your Documentation URL]
-- **Owner ID:** 1270759337916104708
+Server administrators may remove AxioN from their server at any time. Removing the bot does not automatically delete all locally stored server records; data deletion must be requested separately where supported.
 
-### 14.2 Response Time
-
-We aim to respond to all inquiries within:
-- **General questions:** 3-5 business days
-- **Data requests:** 30 days maximum
-- **Urgent security issues:** 24-48 hours
+AxioN users cannot be individually profiled or directly tracked outside the server features they choose to use.
 
 ---
 
-## 15. Transparency Report
+## 11. Data Sharing
 
-We are committed to transparency. Our annual transparency report includes:
-- Number of data requests received
-- Legal disclosure requests
-- Security incidents (if any)
-- Service improvements
+AxioN may share data only as necessary to:
 
-Available at: [Transparency Report URL]
+- Provide requested bot functionality
+- Send requests to third-party APIs or AI providers
+- Support Discord server logging and moderation
+- Comply with applicable legal obligations
+- Protect the security and integrity of the bot and its users
+- Investigate fraud, abuse, or security incidents
 
----
-
-## 16. Compliance Certifications
-
-ZeoN™ strives to comply with:
-- General Data Protection Regulation (GDPR)
-- California Consumer Privacy Act (CCPA)
-- Children's Online Privacy Protection Act (COPPA)
-- Discord's Developer Terms and Policies
+AxioN does not intentionally sell personal data or provide it to advertisers.
 
 ---
 
-## 17. Acknowledgment
+## 12. Security
 
-BY USING ZEON™, YOU ACKNOWLEDGE THAT YOU HAVE READ THIS PRIVACY POLICY, UNDERSTAND IT, AND AGREE TO ITS TERMS. IF YOU DO NOT AGREE, YOU MUST NOT USE THE BOT.
+AxioN uses reasonable measures to protect locally stored data, such as restricted database access, authentication secrets, and operational safeguards.
+
+However, no method of electronic storage or transmission is completely secure. AxioN cannot guarantee that data will never be affected by a security incident, server compromise, or unauthorized access.
+
+Bot operators should protect API keys, database files, environment variables, Discord tokens, webhook URLs, and administrator credentials.
 
 ---
 
-**ZeoN™ Development Team**  
-*Your privacy is our priority*
+## 13. Children’s Privacy
+
+AxioN is intended for use through Discord and is subject to Discord’s minimum age requirements and applicable law. AxioN does not knowingly collect personal information from children outside the minimum age permitted for Discord or the user’s jurisdiction.
+
+If a data-related concern involves a minor, a server administrator or legal guardian may contact the bot operator for appropriate review.
 
 ---
 
-© 2025 ZeoN™. All rights reserved. This Privacy Policy is subject to our Terms of Service. ZeoN™ is not affiliated with, endorsed by, or sponsored by Discord Inc.
+## 14. Your Rights
+
+Depending on your location, you may have rights to:
+
+- Request access to data associated with your Discord ID
+- Request correction of inaccurate data
+- Request deletion of supported personal data
+- Object to or restrict certain processing
+- Request a copy of data where legally required
+
+To submit a request, provide your Discord user ID and enough information for the operator to locate the relevant server and data.
+
+---
+
+## 15. Changes to This Policy
+
+We may update this Privacy Policy when AxioN’s features, storage practices, or legal requirements change. The latest effective date will appear at the top of this page.
+
+Continued use of AxioN after an update means that the updated Privacy Policy applies.
+
+---
+
+## 16. Contact
+
+For privacy questions or data-deletion requests, contact:
+
+**Discord Username:** byownwill  
+**Discord:** https://discord.gg/mwCr8bXSAd 
+**Website:** https://axionbotz.netlify.app
+
+Server owners remain responsible for obtaining appropriate consent and informing their members if they enable logging, moderation, AI, or other data-processing features in their server.
+
